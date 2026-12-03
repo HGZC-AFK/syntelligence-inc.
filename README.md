@@ -1,0 +1,2 @@
+# syntelligence-inc.
+syntelligence,inc.
